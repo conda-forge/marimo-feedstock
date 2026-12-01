@@ -190,7 +190,6 @@ Feedstock Maintainers
 =====================
 
 * [@akshayka](https://github.com/akshayka/)
-* [@carlodri](https://github.com/carlodri/)
 * [@mfansler](https://github.com/mfansler/)
 * [@mscolnick](https://github.com/mscolnick/)
 
